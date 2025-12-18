@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>recipr Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1 class="heading">🍽️ Recipe Tracker🍛</h1>
+
+  <div class="container">
+
+    <form class="content">
+      <label class="alllabel" for="name"> Recipe name</label>
+      <input type="text" id="name" required min="3">
+      <br>
+      <label class="alllabel" for="Ingrediants">Ingrediants</label>
+      <textarea name="Ingrediants" id="Ingredients" required></textarea>
+
+      <label class="alllabel" for="time">Cooking Time:</label>
+      <input type="number" id="time" required>
+
+      <label class="alllabel" for="radio">Difficulty Level:</label>
+      <br>
+      <label for="Easy">Easy</label>
+      <input type="radio" name="difficulty" id="Easy">
+
+      <label for="medium">Medium</label>
+      <input type="radio" name="difficulty" id="medium">
+
+      <label for="Hard">Hard</label>
+      <input type="radio" name="difficulty" id="Hard">
+
+
+      <label class="alllabel" for="Categary">Category:</label>
+      <br>
+      <label for="Breakfast">Breakfast</label>
+      <input type="checkbox" id="Breakfast" class="category">
+
+      <label for="Lunch">Lunch</label>
+      <input type="checkbox" id="Lunch" class="category">
+
+      <label for="Dinner">Dinner</label>
+      <input type="checkbox" id="Dinner" class="category">
+
+      <label for="Snack">Snack</label>
+      <input type="checkbox" id="Snack" class="category">
+
+      <button class="submit">Add Recipe</button>
+    </form>
+
+
+
+
+    <button id="rouletteBtn">🎲 Spin Recipe</button>
+
+
+
+
+    <div id="randomRecipe"></div>
+
+    <div class="recipebox">
+      <h2>All Recipes</h2>
+      <!-- card -->
+      <div class="recipe-container"></div>
+
+
+
+      <h2>⭐ Favorites</h2>
+      <ul id="favoritesList"></ul>
+
+
+      <h2>🔥 Recently Cooked</h2>
+      <ul id="recentList"></ul>
+
+    </div>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
